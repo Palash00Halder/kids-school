@@ -1,0 +1,287 @@
+
+.work-sans{
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.body{
+    margin: 50px 100px 50px 100px ;
+}
+/* header-style(Nav) */
+.display-flex{
+    display: flex;
+}
+.font{
+    font-size: 45px;
+}
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+}
+ .nav-item{
+    list-style: none;
+    margin-right: 34px;
+    font-size: 16px;
+}
+.nav-link{
+    text-decoration: none;
+    
+    font-size: 20px;
+    
+}
+.btn{
+    font-size: 15px;
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: #FEA301;
+    margin-top: 40px;
+    
+}
+.ankor{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-weight: 700;
+}
+.yellow{
+    color: #FEA301 ;
+}
+.akish{
+   color: #01ACFD; 
+}
+.aque{
+    color: #05D4DF;
+}
+.bullo{
+    color: #5D58EF;
+}
+/* banner-style */
+.banner-search{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.empowering{
+    height: 120px;
+}
+.h1{
+    font-size: 60px;
+}
+.empowering{
+    color: #FEA301;
+}
+.towards{
+    color: #01ACFD;
+}
+.para{
+    font-size: 20px;
+}
+.dark-1{
+    color: rgba(58, 58, 58, 1);
+}
+
+/* main-search */
+main{
+    margin: 50px 100px 50px 100px ;
+    background-image: url(B11-A2-Kids-School/assets/bg.png);
+    margin-top: 100px;
+}
+.fist-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: auto;
+}
+.box-color01{
+    background: linear-gradient(#DEFFF3, white);
+}
+.box-color02{
+    background: linear-gradient(#FFF4DC, white);
+}
+.box-color03{
+    background: linear-gradient(#F2E8FF, white);
+}
+
+.item-box{
+    padding: 10px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    height: 360px;
+    border-color: #DEFFF3;
+}
+.item-box:hover{
+    transform: scale(0.8);
+}
+.dark-2{
+    color: #808080;
+    font-size: 12px;
+}
+.btn-1{
+    background-color: white;
+    border: none;
+}
+.btn-1 a{
+    text-decoration: none;
+}
+.bagune{
+    color: #8700FF;
+}
+.standard{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.search01{
+    margin-bottom: 100px;
+}
+.boll{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #FEA301;
+    
+}
+.goll-boll{
+    margin-top: 60px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+}
+.boll p{
+    font-size: 30px;
+    color: white;
+    margin: 10px ;
+    
+}
+.border-radius{
+    border-radius: 15px;
+}
+.story-title{
+    height: 400px;
+    display: flex;
+    gap: 10px;
+}
+.square-collage{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.story-box{
+    width: 295px;
+    height: 310px;
+    border-radius: 15px;
+    text-align: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 10px;
+}
+.story-name{
+    margin-top: 35px;
+    font-weight: 700;
+}
+.story-heardr{
+    font-size: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.story-para{
+    font-size: 15px;
+}
+
+.new-box{
+    gap: 70px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 10px;
+    align-items: center;
+    height: 650px;
+}
+#experience-badge{
+  padding: 15px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-left: -500px;
+  margin-top: -250px;
+  border: none;
+  background-color: #3CD8E8;
+  border-radius: 25px;
+  color: white;
+}
+.soto-button{
+    padding: 15px 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: -550px;
+    margin-left: -100px;
+    border: none;
+    background-color: #95B226;
+    border-radius: 25px;
+    color: white;
+}
+.View-All{
+    margin-top: 400px;
+    text-align: center;
+}
+.view{
+    background-color: black;
+    padding: 10px;
+    border: none;
+    height: 50px;
+    width: 200px;
+    font-weight: 600;
+    border-radius: 15px;
+}
+.view a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+/* footer-section */
+.footer-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: #01ACFD;
+    color: white;
+    padding: 50px;
+    justify-content: space-between;
+    
+}
+.footer-img{
+    width: 80px;
+    height: 80px;
+}
+
+.footer-h{
+    font-size: 50px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.footer-li ul li {
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+    margin-left: 50px;
+
+}
+.footer-ul{
+    margin-top: 40px;
+}
+.about-school{
+    margin-left: 35px;
+    font-size: 30px;
+}
+.icone-footer{
+    gap: 50px;
+}
+.keep-footer{
+    font-size: 30px;
+}
+.footer-home{
+    text-decoration: none;
+    color: white;
+}
